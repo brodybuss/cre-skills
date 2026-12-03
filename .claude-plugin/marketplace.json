@@ -1,0 +1,14 @@
+{
+  "name": "brodybuss",
+  "description": "Claude skills for commercial real estate by Brody Buss.",
+  "owner": {
+    "name": "Brody Buss"
+  },
+  "plugins": [
+    {
+      "name": "brodybuss-cre",
+      "source": "./",
+      "description": "Skills for commercial real estate acquisitions work, starting with Deal Analyzer."
+    }
+  ]
+}
