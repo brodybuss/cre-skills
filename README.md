@@ -74,8 +74,13 @@ examples/
   sample-scorecard.md  worked example on a made-up property
 CHANGELOG.md
 CONTRIBUTING.md
+PRIVACY.md
 LICENSE
 ```
+
+## Privacy
+
+The plugin is instructions only. It has no server and sends nothing to its author. See [PRIVACY.md](PRIVACY.md).
 
 ## Contributing
 

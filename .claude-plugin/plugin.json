@@ -3,9 +3,21 @@
   "displayName": "Brody Buss CRE Skills",
   "version": "1.0.0",
   "description": "Skills for commercial real estate acquisitions work. First release: Deal Analyzer, a full deal pipeline with 100-point scoring.",
-  "author": { "name": "Brody Buss", "url": "https://github.com/brodybuss" },
+  "author": {
+    "name": "Brody Buss",
+    "url": "https://github.com/brodybuss"
+  },
   "homepage": "https://github.com/brodybuss/cre-skills",
   "repository": "https://github.com/brodybuss/cre-skills",
   "license": "MIT",
-  "keywords": ["commercial-real-estate", "cre", "underwriting", "acquisitions", "deal-analysis"]
+  "keywords": [
+    "commercial-real-estate",
+    "cre",
+    "underwriting",
+    "acquisitions",
+    "deal-analysis"
+  ],
+  "privacyPolicyUrl": "https://github.com/brodybuss/cre-skills/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/brodybuss/cre-skills/issues",
+  "documentationUrl": "https://github.com/brodybuss/cre-skills#readme"
 }
