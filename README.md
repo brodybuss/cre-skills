@@ -67,14 +67,11 @@ Claude's built-in spreadsheet, Word and PDF skills, when available. Without them
 .claude-plugin/
   plugin.json          plugin name, version, author
   marketplace.json     lets people install by name
-  icon.png
 skills/
   deal-analyzer/
     SKILL.md           the skill itself
 examples/
   sample-scorecard.md  worked example on a made-up property
-scripts/
-  check.py             the check that runs on every push
 CHANGELOG.md
 CONTRIBUTING.md
 LICENSE
